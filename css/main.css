@@ -1,0 +1,50 @@
+body {
+  font-family: "Open Sans", sans-serif; /* Fuente principal para texto */
+  background-color: #f8f9fa; /* Fondo claro */
+  color: #333; /* Texto oscuro */
+  margin: 0;
+  padding: 0;
+}
+
+#menu {
+  font-family: "Montserrat", sans-serif !important; /* Menú con Montserrat */
+  font-size: 18px; /* Tamaño grande para menú */
+  font-weight: 700; /* Negrita */
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+  margin: 20px;
+  color: #222;
+}
+
+#logo {
+  font-family: "Tangerine", serif !important; /* Logo con Tangerine */
+  font-size: 35px; /* Más grande para el logo */
+  font-weight: 700;
+  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
+  color: #222;
+}
+#logo span {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.carousel-inner{
+ 
+  
+  max-height: 39rem; /* Altura máxima para el carrusel */
+
+}
+
+  @media(max-width: 768px) {
+      #intro, #equipo{
+        padding: 20px; /* Espacio reducido en pantallas pequeñas */
+        width: 90% !important;
+      }
+
+    #equipo p {
+      display: none; /* Ocultar párrafo en pantallas pequeñas */
+    }
+  
+  
+}
+
+  
+
