@@ -1,23 +1,46 @@
-body {
-  font-family: "Open Sans", sans-serif; /* Fuente principal para texto */
-  background-color: #f8f9fa; /* Fondo claro */
-  color: #333; /* Texto oscuro */
+/* Reset y estilos base */
+* {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
-#menu {
-  font-family: "Montserrat", sans-serif !important; /* Menú con Montserrat */
-  font-size: 18px; /* Tamaño grande para menú */
-  font-weight: 700; /* Negrita */
-  text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.1); /* Sombra ligera */
-  margin: 20px;
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
   color: #222;
+  background-color: #fff;
 }
 
+/* Configuración básica de secciones */
+section {
+  width: 100%;
+  padding: 3rem 0;   /* espacio arriba y abajo */
+}
+
+/* Solo intro pantalla completa */
+#intro {
+  min-height: 10vh;  /* hero más controlado */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Otras secciones = adaptativas */
+#servicios,
+#equipo,
+#contacto {
+  height: auto; /* 👈 nunca forzar height:100% */
+  min-height: auto;
+}
+
+/* Logo */
 #logo {
-  font-family: "Tangerine", serif !important; /* Logo con Tangerine */
-  font-size: 35px; /* Más grande para el logo */
+  font-family: "Tangerine", serif !important;
+  font-size: 35px;
   font-weight: 700;
   text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.2);
   color: #222;
@@ -26,25 +49,48 @@ body {
   display: inline-block;
   transition: transform 0.3s ease;
 }
-.carousel-inner{
- 
-  
-  max-height: 39rem; /* Altura máxima para el carrusel */
 
+/* Carrusel */
+.carousel-inner {
+  max-height: 39rem;
+}
+.container-inicial {
+  width: 45vw;
+  margin: 0 auto;
+}
+#local {
+  margin-top: 0 !important;
+  margin-bottom:0.5rem; /* o lo que quieras */
 }
 
-  @media(max-width: 768px) {
-      #intro, #equipo{
-        padding: 20px; /* Espacio reducido en pantallas pequeñas */
-        width: 90% !important;
-      }
 
-    #equipo p {
-      display: none; /* Ocultar párrafo en pantallas pequeñas */
-    }
-  
-  
+
+
+/* Formulario */
+.formulario {
+  width: 100%;
 }
 
-  
+/* Media Queries */
+@media (max-width: 1200px) {
+  #local {
+    flex-wrap: wrap;
+    padding-top: 30px;
+  }
+  .wrapper {
+    width: 90%;
+    margin: auto;
+    padding-top: 50px;
+  }
+}
 
+@media (max-width: 768px) {
+  #intro,
+  #equipo {
+    padding: 20px;
+    width: 90% !important;
+  }
+  #equipo p {
+    display: none;
+  }
+}
